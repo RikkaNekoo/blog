@@ -36,7 +36,7 @@ params:
 
     footer:
         since: 2024
-        customText: <a href="https://icp.gov.moe/?keyword=20240925" target="_blank">萌ICP备20240925号</a>
+        customText: <a href="https://icp.gov.moe/20240925.html" target="_blank">萌ICP备20240925号</a>
 
     dateFormat:
         published: 2006-01-02
