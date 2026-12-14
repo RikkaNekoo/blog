@@ -11,7 +11,7 @@
         --twikoo-body-text-color-main: rgba(255, 255, 255, 0.9);
         --twikoo-body-text-color: rgba(255, 255, 255, 0.7);
     }
-    .twikoo .el-input-group__prepend,
+    .twikoo .tk-input-group__prepend,
     .twikoo .tk-action-icon,
     .twikoo .tk-submit-action-icon,
     .twikoo .tk-time,
@@ -19,26 +19,62 @@
     .twikoo .tk-comments-count {
         color: var(--twikoo-body-text-color);
     }
-    .twikoo .el-input__inner,
-    .twikoo .el-textarea__inner,
+    .twikoo .tk-input__inner,
     .twikoo .tk-preview-container,
     .twikoo .tk-content,
     .twikoo .tk-nick,
     .twikoo .tk-send,
     .twikoo .tk-comments-no,
-    .twikoo .el-input__count,
+    .twikoo .tk-input__count,
     .twikoo .tk-submit-action-icon {
-        color: var(--twikoo-body-text-color-main)!important;
+        color: var(--twikoo-body-text-color-main) !important;
     }
-    .twikoo .el-button{
-        color: var(--twikoo-body-text-color)!important;
+    .twikoo .tk-button {
+        color: var(--twikoo-body-text-color) !important;
     }
-    .twikoo .el-input__count {
+    .twikoo .tk-input__count {
         color: var(--twikoo-body-text-color) !important;
     }
     .OwO .OwO-body {
         background-color: var(--body-background) !important;
         color: var(--body-text-color) !important;
+    }
+    /* 修复 Stack 主题 html { font-size: 62.5% } 导致 Twikoo 2.0 rem 字号偏小 */
+    .twikoo .tk-input,
+    .twikoo .tk-input__inner,
+    .twikoo .tk-button {
+        font-size: 14px;
+    }
+    .twikoo .tk-input--small .tk-input__inner,
+    .twikoo .tk-input--small .tk-input-group__prepend,
+    .twikoo .tk-input--small .tk-input-group__append,
+    .twikoo div.code-toolbar > .toolbar {
+        font-size: 13px;
+    }
+    .twikoo .tk-input--mini .tk-input__inner,
+    .twikoo .tk-input--mini .tk-input-group__prepend,
+    .twikoo .tk-input--mini .tk-input-group__append,
+    .twikoo .tk-input__count,
+    .twikoo .tk-button--small,
+    .twikoo .tk-button--mini,
+    .twikoo .tk-action-count,
+    .twikoo .tk-sort-item,
+    .twikoo .tk-error__toggle,
+    .twikoo .tk-error__detail {
+        font-size: 12px;
+    }
+    .twikoo .tk-button--large,
+    .twikoo .tk-panel-logout {
+        font-size: 16px;
+    }
+    .twikoo .tk-comments-title,
+    .twikoo .tk-admin-config-group-title,
+    .twikoo .tk-admin-import-label,
+    .twikoo .tk-login-title {
+        font-size: 20px;
+    }
+    .twikoo .tk-panel-title {
+        font-size: 24px;
     }
 </style>
 
